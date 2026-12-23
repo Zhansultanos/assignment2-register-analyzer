@@ -120,7 +120,7 @@ AND gives 1 only when both bits are 1, OR gives when atleast one is 1. XOR gives
 6) How to run
 1. Install SASM.
 2. In Settings, Build, choose NASM and x64.
-3. Open the source file with File, Open.
+3. Open the source file with File, Open. Source file: `src/register_analyzer.asm`
 4. Build and run it. It doesnt print anything because the results are in registers and memory.
 5. Put breakpoints, i marked them with comment BP, then start debugging
 
