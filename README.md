@@ -129,10 +129,15 @@ AND gives 1 only when both bits are 1, OR gives when atleast one is 1. XOR gives
 This was a great practice for understanding registers. Everything neccesary like flags and logical operators like AND or XOR became much more clear since they became from abstract "something" to actual stuff i got to use. Assembler still a bit unintuitive to me but its matter of expirience. Managing a lot of images was frustrating though.
 
 • How addressing modes provide access to memory.
+
 It uses start address of array and adds index to access elements.
+
 • Why processor flags are important.
+
 Because programm looks at them to make decisions. 
+
 • Practical applications of bitwise operations.
+
 Its used in real life as well, like any app has settings to turn on and off something. Bit can represent those settings.
 
    
